@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Прототип главной — Spirzen и Вселенная ИТ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #f6f3ec;
+      --ink: #1c1917;
+      --ink-dim: #57534e;
+      --violet: #5b3df5;
+      --night: #070b16;
+      --night-2: #10182c;
+      --mist: #c9d4ea;
+      --glow: #7dd3fc;
+      --line: rgba(28, 25, 23, 0.12);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      min-height: 100vh;
+      font: 16px/1.5 Inter, system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    a { color: inherit; }
+    button, input { font: inherit; }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 100vh;
+      position: relative;
+    }
+    .half {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 4.5rem 7vw 3.5rem;
+    }
+    .half-open { background: var(--paper); }
+    .half-school {
+      color: #f8fafc;
+      background:
+        radial-gradient(520px 320px at 70% 18%, rgba(125, 211, 252, 0.16), transparent 60%),
+        radial-gradient(420px 280px at 20% 80%, rgba(91, 61, 245, 0.28), transparent 65%),
+        var(--night);
+    }
+    .stars {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(1px 1px at 12% 22%, rgba(255,255,255,.7) 50%, transparent 51%),
+        radial-gradient(1px 1px at 28% 68%, rgba(255,255,255,.45) 50%, transparent 51%),
+        radial-gradient(1.5px 1.5px at 72% 30%, rgba(255,255,255,.8) 50%, transparent 51%),
+        radial-gradient(1px 1px at 84% 74%, rgba(255,255,255,.4) 50%, transparent 51%),
+        radial-gradient(1px 1px at 46% 14%, rgba(255,255,255,.55) 50%, transparent 51%),
+        radial-gradient(1px 1px at 60% 86%, rgba(255,255,255,.35) 50%, transparent 51%);
+    }
+
+    .kicker {
+      margin: 0 0 0.8rem;
+      font: 700 0.72rem/1 Manrope, sans-serif;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    .half-open .kicker { color: var(--violet); }
+    .half-school .kicker { color: var(--glow); }
+    h1 {
+      margin: 0;
+      font: 800 clamp(3.2rem, 5.4vw, 5.4rem)/0.92 Manrope, sans-serif;
+      letter-spacing: -0.045em;
+    }
+    .half-school h1 { font-size: clamp(2.6rem, 4.2vw, 4.2rem); max-width: 10ch; }
+    .lead {
+      max-width: 34rem;
+      margin: 1.1rem 0 0;
+      font-size: 1.05rem;
+    }
+    .half-open .lead { color: var(--ink-dim); }
+    .half-school .lead { color: var(--mist); }
+
+    .stack { margin-top: 1.6rem; display: grid; gap: 0.7rem; max-width: 26rem; }
+    .row { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.72rem 1.05rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font: 700 0.95rem/1 Manrope, sans-serif;
+      text-decoration: none;
+    }
+    .btn-ink { background: var(--ink); color: #fff; }
+    .btn-ink:hover { background: #000; }
+    .btn-ghost {
+      background: transparent;
+      border-color: var(--line);
+      color: var(--ink);
+    }
+    .btn-ghost:hover { border-color: var(--ink); }
+    .btn-light { background: #fff; color: var(--night); }
+    .btn-light:hover { background: var(--glow); }
+    .btn-line {
+      background: transparent;
+      border-color: rgba(255,255,255,.28);
+      color: #fff;
+    }
+    .btn-line:hover { border-color: #fff; }
+
+    .links { display: grid; gap: 0.35rem; margin-top: 0.4rem; }
+    .links a {
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1px solid transparent;
+      width: fit-content;
+    }
+    .half-open .links a { color: var(--ink); }
+    .half-open .links a:hover { border-bottom-color: var(--violet); color: var(--violet); }
+    .half-school .links a { color: var(--mist); }
+    .half-school .links a:hover { color: #fff; border-bottom-color: var(--glow); }
+
+    .search {
+      display: flex;
+      gap: 0.45rem;
+      margin-top: 1.35rem;
+      max-width: 26rem;
+    }
+    .search input {
+      flex: 1;
+      min-width: 0;
+      padding: 0.75rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink);
+    }
+    .search input:focus { outline: 2px solid rgba(91, 61, 245, 0.35); border-color: var(--violet); }
+    .hits { list-style: none; margin: 0.6rem 0 0; padding: 0; max-width: 26rem; }
+    .hits a { font-weight: 650; text-decoration: none; color: var(--violet); }
+    .hits span { display: block; color: var(--ink-dim); font-size: 0.88rem; font-weight: 400; }
+
+    .points { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; gap: 0.65rem; max-width: 24rem; }
+    .points li {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 0.7rem;
+      align-items: baseline;
+    }
+    .points b {
+      font: 800 0.78rem/1 Manrope, sans-serif;
+      letter-spacing: 0.08em;
+      color: var(--glow);
+    }
+
+    .seam {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      z-index: 2;
+      width: 92px;
+      height: 92px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: conic-gradient(from 180deg, var(--paper) 0 50%, var(--night) 50% 100%);
+      box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.45),
+        0 16px 40px rgba(0, 0, 0, 0.28);
+      pointer-events: none;
+    }
+    .seam span {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #0e1630;
+      color: #fff;
+      font: 800 1.05rem/1 Manrope, sans-serif;
+      letter-spacing: 0.04em;
+      box-shadow: inset 0 0 0 2px rgba(125, 211, 252, 0.7);
+    }
+
+    .note {
+      position: absolute;
+      left: 1.25rem;
+      bottom: 1rem;
+      margin: 0;
+      font-size: 0.78rem;
+      color: var(--ink-dim);
+    }
+
+    @media (max-width: 860px) {
+      .split { grid-template-columns: 1fr; }
+      .half { padding: 3.2rem 1.4rem 2.4rem; }
+      .seam { display: none; }
+      .note { position: static; padding: 0 1.4rem 1.4rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .seam { box-shadow: 0 8px 20px rgba(0,0,0,.2); }
+    }
+  </style>
+</head>
+<body>
+  <main class="split">
+    <section class="half half-open" aria-labelledby="spirzen-title">
+      <p class="kicker">Открытая энциклопедия</p>
+      <h1 id="spirzen-title">Spirzen</h1>
+      <p class="lead">Систематизированные знания по информационным технологиям. Бесплатно, без рекламы и без регистрации. Интерактив живёт прямо в статье.</p>
+      <form class="search" id="search" role="search">
+        <input type="search" name="q" placeholder="Статья, термин, тема…" aria-label="Найти раздел" autocomplete="off" />
+        <button class="btn btn-ghost" type="submit">Найти</button>
+      </form>
+      <ul class="hits" id="hits" hidden></ul>
+      <div class="stack">
+        <div class="row">
+          <a class="btn btn-ink" href="https://spirzen.ru/section/basics">Начать с основ</a>
+          <a class="btn btn-ghost" href="https://spirzen.ru/about/interactive">Витрина</a>
+        </div>
+        <div class="links">
+          <a href="https://spirzen.ru/encyclopedia/1-basics/1-035-bazovaya-informatika/101">Компьютерная грамотность с нуля</a>
+          <a href="https://spirzen.ru/encyclopedia/1-basics/1-03-dorozhnaya-karta-izucheniya/101">Указатель — где и о чём почитать</a>
+          <a href="https://github.com/Spirzen/it-knowledge-base/releases/download/Mobile/it-universe.apk">Приложение для Android</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="half half-school" aria-labelledby="school-title">
+      <div class="stars" aria-hidden="true"></div>
+      <p class="kicker">Школа</p>
+      <h1 id="school-title">Вселенная ИТ</h1>
+      <p class="lead">Вселенная информационных технологий. Карта прокачки, тренажёры и симуляторы — когда энциклопедии уже мало и нужен путь.</p>
+      <ul class="points">
+        <li><b>01</b><span>Уровни от грамотности до инфраструктуры</span></li>
+        <li><b>02</b><span>Тренажёры, квизы и симулятор компании</span></li>
+        <li><b>03</b><span>Часть материалов открыта без оплаты</span></li>
+      </ul>
+      <div class="stack">
+        <div class="row">
+          <a class="btn btn-light" href="https://it-un.ru">Перейти на it-un.ru</a>
+          <a class="btn btn-line" href="https://www.it-un.ru/universe">Презентация</a>
+        </div>
+        <div class="links">
+          <a href="https://www.it-un.ru/tariffs">Тарифы</a>
+          <a href="https://spirzen.ru/">Энциклопедия остаётся здесь, на Spirzen</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="seam" aria-hidden="true"><span>IT</span></div>
+  </main>
+  <p class="note">Прототип. Живая главная не заменена.</p>
+
+  <script>
+    const sections = [
+      ['Основы', 'Грамотность, компьютер, информация.', 'https://spirzen.ru/section/basics'],
+      ['Система и сеть', 'ОС, терминал, сеть, железо.', 'https://spirzen.ru/section/system-network'],
+      ['Данные и разметка', 'SQL, HTML, CSS, JSON.', 'https://spirzen.ru/section/data-markup'],
+      ['Код и разработка', 'Алгоритмы, Git, отладка.', 'https://spirzen.ru/section/code-dev'],
+      ['Программирование', 'JavaScript, Python, Java, C# и другие.', 'https://spirzen.ru/section/languages'],
+      ['Искусственный интеллект', 'Нейросети и машинное обучение.', 'https://spirzen.ru/section/ai'],
+      ['Проект', 'Команда, методологии, архитектура.', 'https://spirzen.ru/section/project'],
+      ['Инфраструктура', 'Облака, DevOps, безопасность.', 'https://spirzen.ru/section/infra-security'],
+      ['Спин-офф', 'Игры, графика, отраслевое ПО.', 'https://spirzen.ru/section/spinoff'],
+    ];
+    const hits = document.getElementById('hits');
+    document.getElementById('search').addEventListener('submit', (event) => {
+      event.preventDefault();
+      const query = new FormData(event.currentTarget).get('q').toString().trim().toLowerCase();
+      const found = sections.filter((section) => !query || (section[0] + ' ' + section[1]).toLowerCase().includes(query));
+      hits.hidden = found.length === 0;
+      hits.innerHTML = found.slice(0, 5).map((section) =>
+        '<li><a href="' + section[2] + '">' + section[0] + '</a><span>' + section[1] + '</span></li>'
+      ).join('');
+    });
+  </script>
+</body>
+</html>

@@ -577,6 +577,303 @@ html[data-theme='dark'] {
   border-color: var(--ifm-color-primary);
 }
 
+.split {
+  --split-paper: #f6f3ec;
+  --split-ink: #1c1917;
+  --split-dim: #57534e;
+  --split-violet: #5b3df5;
+  --split-night: #070b16;
+  --split-mist: #c9d4ea;
+  --split-glow: #7dd3fc;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto auto 7.5rem auto auto;
+  align-items: stretch;
+  width: 100%;
+}
+
+.col {
+  position: relative;
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: 1 / -1;
+  align-content: center;
+  gap: 0;
+  min-width: 0;
+  padding: 3.25rem 4.75rem 3rem 6vw;
+}
+
+.colSchool {
+  padding: 3.25rem 6vw 3rem 4.75rem;
+  color: #f8fafc;
+  background:
+    radial-gradient(520px 320px at 72% 12%, rgba(125, 211, 252, 0.16), transparent 60%),
+    radial-gradient(420px 280px at 18% 88%, rgba(91, 61, 245, 0.28), transparent 65%),
+    var(--split-night);
+}
+
+.colOpen {
+  color: var(--split-ink);
+  background: var(--split-paper);
+}
+
+.splitStars {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1px 1px at 12% 22%, rgba(255, 255, 255, 0.7) 50%, transparent 51%),
+    radial-gradient(1px 1px at 28% 68%, rgba(255, 255, 255, 0.45) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 72% 30%, rgba(255, 255, 255, 0.8) 50%, transparent 51%),
+    radial-gradient(1px 1px at 84% 74%, rgba(255, 255, 255, 0.4) 50%, transparent 51%),
+    radial-gradient(1px 1px at 46% 14%, rgba(255, 255, 255, 0.55) 50%, transparent 51%),
+    radial-gradient(1px 1px at 60% 86%, rgba(255, 255, 255, 0.35) 50%, transparent 51%);
+}
+
+.kicker {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 0.75rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--split-violet);
+}
+
+.kickerSchool {
+  color: var(--split-glow);
+}
+
+.splitTitle {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  min-height: 2.05em;
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  font-weight: 800;
+  line-height: 0.96;
+  letter-spacing: -0.045em;
+  color: inherit;
+}
+
+.splitLead {
+  position: relative;
+  z-index: 1;
+  max-width: 34rem;
+  min-height: 4.7em;
+  margin: 1rem 0 0;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+.colOpen .splitLead {
+  color: var(--split-dim);
+}
+
+.colSchool .splitLead {
+  color: var(--split-mist);
+}
+
+.splitSlot {
+  position: relative;
+  z-index: 1;
+  min-height: 7.5rem;
+  margin-top: 1.2rem;
+}
+
+.splitPoints {
+  margin: 1.2rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  align-content: start;
+  gap: 0.55rem;
+  max-width: 26rem;
+}
+
+.splitPoints li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.7rem;
+  align-items: baseline;
+}
+
+.splitPoints b {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--split-glow);
+}
+
+.splitActions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.35rem;
+}
+
+.splitBtn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.72rem 1.05rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.splitBtn:hover {
+  text-decoration: none;
+}
+
+.splitBtnInk {
+  background: var(--split-ink);
+  color: #fff;
+}
+
+.splitBtnInk:hover {
+  background: #000;
+  color: #fff;
+}
+
+.splitBtnGhost {
+  background: transparent;
+  border-color: rgba(28, 25, 23, 0.16);
+  color: var(--split-ink);
+}
+
+.splitBtnGhost:hover {
+  border-color: var(--split-ink);
+  color: var(--split-ink);
+}
+
+.splitBtnLight {
+  background: #fff;
+  color: var(--split-night);
+}
+
+.splitBtnLight:hover {
+  background: var(--split-glow);
+  color: var(--split-night);
+}
+
+.splitBtnLine {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #fff;
+}
+
+.splitBtnLine:hover {
+  border-color: #fff;
+  color: #fff;
+}
+
+.splitLinks {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.85rem;
+}
+
+.splitLinks a {
+  width: fit-content;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.colOpen .splitLinks a {
+  color: var(--split-ink);
+}
+
+.colOpen .splitLinks a:hover {
+  color: var(--split-violet);
+  border-bottom-color: var(--split-violet);
+}
+
+.colSchool .splitLinks a {
+  color: var(--split-mist);
+}
+
+.colSchool .splitLinks a:hover {
+  color: #fff;
+  border-bottom-color: var(--split-glow);
+}
+
+.splitBtn:focus-visible,
+.splitLinks a:focus-visible {
+  outline: 2px solid var(--split-glow);
+  outline-offset: 3px;
+}
+
+.seam {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 2;
+  width: 84px;
+  height: 84px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(from 180deg, var(--split-paper) 0 50%, var(--split-night) 50% 100%);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.45),
+    0 16px 40px rgba(0, 0, 0, 0.28);
+  pointer-events: none;
+}
+
+.seam span {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #0e1630;
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  box-shadow: inset 0 0 0 2px rgba(125, 211, 252, 0.7);
+}
+
+@supports not (grid-template-rows: subgrid) {
+  .col {
+    grid-row: auto;
+    grid-template-rows: auto auto auto 7.5rem auto auto;
+  }
+}
+
+@media screen and (max-width: 996px) {
+  .split {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+  }
+
+  .col,
+  .colSchool {
+    grid-row: auto;
+    grid-template-rows: none;
+    padding: 2.5rem 1.35rem 2.25rem;
+  }
+
+  .splitTitle,
+  .splitLead,
+  .splitSlot {
+    min-height: 0;
+  }
+
+  .seam {
+    display: none;
+  }
+}
+
 @media screen and (max-width: 996px) {
   .universeSection {
     padding-bottom: 2rem;

@@ -5,7 +5,6 @@ import Heading from '@theme/Heading';
 import Link from '@docusaurus/Link';
 
 import HomepageHeroSearch from '@site/src/components/HomepageHeroSearch';
-import UniverseLogo from '@site/src/components/UniverseLogo';
 import styles from './index.module.css';
 
 const UniverseMap = lazy(() => import('@site/src/components/UniverseMap'));
@@ -32,60 +31,69 @@ function HomeSectionFallback({minHeight = '12rem'}) {
 
 function HomepageHeader() {
   return (
-    <header className={clsx('hero', styles.heroBanner)}>
-      <div className="container">
-        <div className={clsx('hero-card', styles.heroCard)}>
-          <Heading as="h1" className={clsx('hero__title', styles.heroLogoTitle)}>
-            <UniverseLogo />
-          </Heading>
-          <p className={clsx('hero__subtitle', styles.heroSubtitle)}>
-            Энциклопедия с интерактивом внутри статей. Бесплатно, без рекламы и
-            партнёрских вставок — только систематизированные знания.
-          </p>
-          <HomepageHeroSearch />
-          <div className={styles.heroActions}>
-            <div className={styles.buttons}>
-              <Link
-                className="button button--primary button--lg"
-                to="/section/basics">
-                Начать с основ
-              </Link>
-              <Link
-                className="button button--secondary button--lg"
-                to="/about/interactive"
-                prefetch={false}>
-                Витрина
-              </Link>
-              <a
-                className="button button--outline button--primary button--lg"
-                href={UNIVERSE_URL}
-                target="_blank"
-                rel="noopener noreferrer">
-                Перейти к Вселенной ИТ
-              </a>
-            </div>
-            <Link
-              className={styles.heroIndexLink}
-              to="/encyclopedia/1-basics/1-035-bazovaya-informatika/101"
-              prefetch={false}>
-              Компьютерная грамотность с нуля
-            </Link>
-            <Link className={styles.heroIndexLink} to={INDEX_GUIDE_PATH} prefetch={false}>
-              Указатель — где и о чём почитать
-            </Link>
-          </div>
-          <footer className={styles.heroFooter}>
-            <a
-              className={styles.heroFooterLink}
-              href={APK_DOWNLOAD_URL}
-              download="it-universe.apk"
-              target="_blank"
-              rel="noopener noreferrer">
-              Скачать приложение для Android (APK)
-            </a>
-          </footer>
+    <header className={styles.split}>
+      <section className={clsx(styles.col, styles.colOpen)} aria-labelledby="spirzen-title">
+        <p className={styles.kicker}>Открытая энциклопедия</p>
+        <Heading as="h1" id="spirzen-title" className={styles.splitTitle}>
+          Spirzen
+        </Heading>
+        <p className={styles.splitLead}>
+          Систематизированные знания по информационным технологиям. Бесплатно,
+          без рекламы и без регистрации. Интерактив живёт прямо в статье.
+        </p>
+        <div className={styles.splitSlot}>
+          <HomepageHeroSearch align="start" />
         </div>
-      </div>
+        <div className={styles.splitActions}>
+          <Link className={clsx(styles.splitBtn, styles.splitBtnInk)} to="/section/basics">
+            Начать с основ
+          </Link>
+          <Link className={clsx(styles.splitBtn, styles.splitBtnGhost)} to="/about/interactive">
+            Витрина
+          </Link>
+        </div>
+        <div className={styles.splitLinks}>
+          <Link to="/encyclopedia/1-basics/1-035-bazovaya-informatika/101">
+            Компьютерная грамотность с нуля
+          </Link>
+          <Link to={INDEX_GUIDE_PATH}>
+            Указатель — где и о чём почитать
+          </Link>
+          <a href={APK_DOWNLOAD_URL} download="it-universe.apk">
+            Приложение для Android
+          </a>
+        </div>
+      </section>
+
+      <section className={clsx(styles.col, styles.colSchool)} aria-labelledby="school-title">
+        <div className={styles.splitStars} aria-hidden="true" />
+        <p className={clsx(styles.kicker, styles.kickerSchool)}>Школа</p>
+        <Heading as="h2" id="school-title" className={styles.splitTitle}>
+          Вселенная ИТ
+        </Heading>
+        <p className={styles.splitLead}>
+          Вселенная информационных технологий. Карта прокачки, тренажёры и
+          симуляторы — когда энциклопедии уже мало и нужен путь.
+        </p>
+        <ol className={clsx(styles.splitSlot, styles.splitPoints)}>
+          <li><b>01</b><span>Уровни от грамотности до инфраструктуры</span></li>
+          <li><b>02</b><span>Тренажёры, квизы и симулятор компании</span></li>
+          <li><b>03</b><span>Часть материалов открыта без оплаты</span></li>
+        </ol>
+        <div className={styles.splitActions}>
+          <a className={clsx(styles.splitBtn, styles.splitBtnLight)} href={UNIVERSE_URL}>
+            Перейти на it-un.ru
+          </a>
+          <a className={clsx(styles.splitBtn, styles.splitBtnLine)} href="https://www.it-un.ru/universe">
+            Презентация
+          </a>
+        </div>
+        <div className={styles.splitLinks}>
+          <a href="https://www.it-un.ru/tariffs">Тарифы</a>
+        </div>
+      </section>
+
+      <div className={styles.seam} aria-hidden="true"><span>IT</span></div>
     </header>
   );
 }
@@ -219,31 +227,6 @@ function HomepageFeatures() {
   );
 }
 
-function HomepageUniverseBanner() {
-  return (
-    <section className={styles.universeSection} aria-labelledby="home-universe-title">
-      <div className="container">
-        <div className={clsx('home-panel', styles.homePanel, styles.universeBanner)}>
-          <Heading as="h2" className={styles.sectionTitle} id="home-universe-title">
-            Вселенная ИТ
-          </Heading>
-          <p className={styles.sectionLead}>
-            Этот проект является другой, более крупной и масштабной платформой. Текущая
-            энциклопедия является её бесплатным предком. Попробуйте.
-          </p>
-          <a
-            className="button button--primary button--lg"
-            href={UNIVERSE_URL}
-            target="_blank"
-            rel="noopener noreferrer">
-            Перейти к Вселенной ИТ
-          </a>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 export default function Home() {
   return (
     <Layout
@@ -262,7 +245,6 @@ export default function Home() {
         <HomepageInteractive />
         <HomepageDiscover />
         <HomepageFeatures />
-        <HomepageUniverseBanner />
       </main>
     </Layout>
   );
