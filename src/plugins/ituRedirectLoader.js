@@ -16,13 +16,13 @@ function buildRedirectPage({toUrl, searchAnchorForwarding}) {
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="refresh" content="0; url=${toUrl}">
     <link rel="canonical" href="${toUrl}" />
-    <title>Переход — Вселенная IT</title>
+    <title>Переход — Spirzen</title>
     <style>${loaderCss}
 body { margin: 0; }</style>
   </head>
   <body>
     <div class="itu-loader-host itu-loader-host--page">
-      ${loaderMarkup({title: 'Вселенная IT', label: 'Переход на обновлённый раздел…'})}
+      ${loaderMarkup({title: 'Spirzen', label: 'Переход на обновлённый раздел…'})}
     </div>
     <script>
       window.location.href = ${jsTarget};

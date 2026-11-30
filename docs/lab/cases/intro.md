@@ -1,6 +1,6 @@
 ---
 title: Кейсы — о разделе
-description: Подборка материалов раздела Кейсы в энциклопедии Вселенная IT
+description: Подборка материалов раздела Кейсы в энциклопедии Spirzen
 sidebar_label: Кейсы — о разделе
 slug: /lab/Кейсы/intro
 related:

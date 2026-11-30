@@ -155,7 +155,7 @@ const ecosystemFooter = buildDocusaurusFooter(
 );
 
 module.exports = {
-  title: 'Вселенная IT',
+  title: 'Spirzen',
   tagline: 'Единый и ультимативный гайд по IT',
   favicon: 'img/favicon.ico',
 
@@ -476,9 +476,9 @@ module.exports = {
     // },
 
     navbar: {
-      title: 'Вселенная IT',
+      title: 'Spirzen',
       logo: {
-        alt: 'IT Logo',
+        alt: 'Spirzen',
         src: 'img/docusaurus.png',
       },
       items: [
@@ -496,7 +496,7 @@ module.exports = {
         {type: 'custom-docSearch', position: 'right'},
         {
           href: 'https://it-un.ru',
-          label: 'К Вселенной ИТ',
+          label: 'Вселенная ИТ',
           position: 'right',
           className: 'navbar-universe-link',
         },

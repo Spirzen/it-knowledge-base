@@ -282,7 +282,7 @@ function LabTrainersHubInner({defaultCategory = 'sql', defaultTrainer}) {
   return (
     <DemoShell className={styles.layout}>
       <DemoCard
-        title="Тренажёры Вселенной IT"
+        title="Тренажёры Spirzen"
         subtitle="Встроенные симуляторы с проверкой — SQL, терминалы, Git, Docker и другие темы. Выберите категорию и тренажёр."
       >
         <div className={styles.categoryRow}>

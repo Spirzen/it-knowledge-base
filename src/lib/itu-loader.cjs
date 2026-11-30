@@ -21,7 +21,7 @@ function escapeHtml(value) {
 }
 
 function loaderMarkup(options = {}) {
-  const title = options.title ?? 'Вселенная IT';
+  const title = options.title ?? 'Spirzen';
   const label = options.label ?? 'Загрузка…';
   const labelHtml = options.compact
     ? `<p class="itu-loader__label">${escapeHtml(label)}</p>`

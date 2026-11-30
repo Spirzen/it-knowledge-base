@@ -1,6 +1,6 @@
 ---
 title: Поиск информации — о разделе
-description: "Подборка материалов раздела Поиск информации в энциклопедии Вселенная IT."
+description: "Подборка материалов раздела Поиск информации в энциклопедии Spirzen."
 sidebar_label: Поиск информации — о разделе
 related:
   - title: Данные и информация
@@ -34,7 +34,7 @@ import DocCardList from '@theme/DocCardList';
 
 **На своём компьютере** (логи, исходники, конфиги) текст ищут отдельно от веб-поиска — [поиск текста в файлах](/encyclopedia/2-system-network/2-05-terminal/104) (Ctrl+F, VS Code, `grep`, Windows и macOS).
 
-На ["Вселенной IT"](https://spirzen.ru) материалы энциклопедии ищутся **своим клиентским поиском** в шапке (`Ctrl+K`) — без Algolia и без полнотекстового индекса тела статей. Схема сборки и runtime — в [Эффективный поиск в интернете](/encyclopedia/1-basics/1-21-poisk-informatsii/3#poisk-po-vselennoy-it).
+На ["Spirzen"](https://spirzen.ru) материалы энциклопедии ищутся **своим клиентским поиском** в шапке (`Ctrl+K`) — без Algolia и без полнотекстового индекса тела статей. Схема сборки и runtime — в [Эффективный поиск в интернете](/encyclopedia/1-basics/1-21-poisk-informatsii/3#poisk-po-vselennoy-it).
 
 <ExternalPlayEmbed example="basics/search-engines-hub" title="Поисковые системы — хаб" minHeight={480} />
 

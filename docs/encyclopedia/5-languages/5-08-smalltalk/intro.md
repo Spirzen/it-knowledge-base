@@ -1,6 +1,6 @@
 ---
 title: Smalltalk — о разделе
-description: "Подборка материалов раздела Smalltalk в энциклопедии Вселенная IT."
+description: "Подборка материалов раздела Smalltalk в энциклопедии Spirzen."
 sidebar_label: Smalltalk — о разделе
 related:
   - title: "SmallDesktop на Morphic — практикум"

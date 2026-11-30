@@ -36,14 +36,14 @@ const sidebars = {
       label: 'Видеоигры',
       href: 'https://games.spirzen.ru/games/intro',
       description:
-        'Игровая индустрия, game studies и разработка игр — материалы, интерактивы и практикумы энциклопедии Вселенная IT.',
+        'Игровая индустрия, game studies и разработка игр — материалы, интерактивы и практикумы энциклопедии Spirzen.',
     },
     {
       type: 'link',
       label: 'Инструменты',
       href: 'https://tools.spirzen.ru/tools/intro',
       description:
-        'Подборка материалов раздела Инструменты в энциклопедии Вселенная IT.',
+        'Подборка материалов раздела Инструменты в энциклопедии Spirzen.',
     },
     {
       type: 'link',
@@ -57,7 +57,7 @@ const sidebars = {
       label: 'Лаборатория',
       href: 'https://lab.spirzen.ru/lab/intro',
       description:
-        'Подборка материалов раздела Лаборатория в энциклопедии Вселенная IT.',
+        'Подборка материалов раздела Лаборатория в энциклопедии Spirzen.',
     },
     {
       type: 'link',

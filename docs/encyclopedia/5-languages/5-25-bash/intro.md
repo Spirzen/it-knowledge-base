@@ -1,6 +1,6 @@
 ---
 title: Bash — о разделе
-description: "Подборка материалов раздела Bash в энциклопедии Вселенная IT."
+description: "Подборка материалов раздела Bash в энциклопедии Spirzen."
 sidebar_label: Bash — о разделе
 related:
   - title: "Bash — однострочники и скрипты"

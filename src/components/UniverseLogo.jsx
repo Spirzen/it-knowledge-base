@@ -197,7 +197,7 @@ export default function UniverseLogo() {
 
         <div className={styles.wordmark}>
           <span id={labelId} className={styles.visuallyHidden}>
-            Вселенная IT — о проекте
+            Spirzen — о проекте
           </span>
           <span className={styles.titleLine} aria-hidden="true">
             <span className={styles.titleWord}>

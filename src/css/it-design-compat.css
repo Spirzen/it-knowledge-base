@@ -1,5 +1,5 @@
 /**
- * Readability & component harmony for IT Universe design themes.
+ * Readability & component harmony for Spirzen design themes.
  * Fixes hardcoded light-only colors in custom.css (tags, callouts, inline code).
  */
 
@@ -42,16 +42,40 @@ html[data-design]:not([data-design='design-universe-original']) {
   --d-callout-title: var(--d-text);
 }
 
-/* Яркий primary на тёмном фоне — тёмный текст на кнопках */
-html[data-design='design-matrix-code'],
-html[data-design='design-phosphor-green'],
-html[data-design='design-neon-tokyo'],
-html[data-design='design-cyber-grid'] {
+/* Яркий primary на тёмном фоне — тёмный текст на кнопках.
+   Двойной [data-design] нужен, чтобы перебить общий
+   html[data-design]:not(...) { --d-on-primary: #fff } выше (та же специфичность, позже в файле). */
+html[data-design][data-design='design-matrix-code'],
+html[data-design][data-design='design-phosphor-green'],
+html[data-design][data-design='design-neon-tokyo'],
+html[data-design][data-design='design-cyber-grid'] {
   --d-on-primary: #0a0a0a;
 }
 
-html[data-design='design-neon-tokyo'] {
+html[data-design][data-design='design-neon-tokyo'] {
   --d-on-primary: #0a0a12;
+}
+
+/* Матрица в светлом режиме: неоновый #00FF41 на светлом фоне не читается —
+   берём тёмно-зелёный primary для ссылок и кнопок, текст на кнопках белый. */
+html[data-theme='light'][data-design][data-design='design-matrix-code'] {
+  --d-primary: #00802b;
+  --d-primary-dark: #006622;
+  --d-accent2: #1a7a1a;
+  --d-on-primary: #ffffff;
+}
+
+/* Контурная кнопка тоже несёт .button--primary, и правило ниже красит её текст
+   в --d-on-primary (рассчитан на заливку). У контура заливки нет — текст цвета primary. */
+html[data-design]:not([data-design='design-universe-original']) .button--outline.button--primary {
+  color: var(--d-primary) !important;
+  border-color: var(--d-primary);
+  background-color: transparent;
+}
+
+html[data-design]:not([data-design='design-universe-original']) .button--outline.button--primary:hover {
+  color: var(--d-on-primary) !important;
+  background-color: var(--d-primary);
 }
 
 html[data-design='design-dark-coder'] .button--primary {

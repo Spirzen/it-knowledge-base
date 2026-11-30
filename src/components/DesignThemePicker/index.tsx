@@ -29,7 +29,7 @@ export default function DesignThemePicker(): React.ReactElement {
   }, []);
 
   return (
-    <label className={styles.root} title="Палитра оформления Вселенной IT">
+    <label className={styles.root} title="Палитра оформления Spirzen">
       <span className={styles.label}>Тема</span>
       <select
         className={styles.select}

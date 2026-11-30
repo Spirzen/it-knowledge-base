@@ -1,7 +1,7 @@
 ﻿---
 title: 1. Основы - о разделе
 description: >-
-  Стартовый раздел IT Universe - цифровая грамотность, устройство ПК, работа с данными, практические инструкции и профессиональная среда
+  Стартовый раздел Spirzen - цифровая грамотность, устройство ПК, работа с данными, практические инструкции и профессиональная среда
 sidebar_label: 1. Основы - о разделе
 slug: /section/basics
 id: basics
@@ -16,7 +16,7 @@ id: basics
 
 ## Основы
 
-В архитектуре знаний для развития по методологии "Вселенной IT" нужно заложить фундамент:
+В архитектуре знаний для развития по методологии "Spirzen" нужно заложить фундамент:
 - понять, как работает компьютер;
 - повторить основы информатики;
 - изучить саму IT-сферу - бизнес, государство, регулирование, правила и профессии;
@@ -35,7 +35,7 @@ id: basics
 |--------|---------------|--------|
 | **Никогда не пользовались ПК** | [1.035. Основы компьютерной грамотности](/encyclopedia/1-basics/1-035-bazovaya-informatika/101) | [1.11 Файлы и пути](/encyclopedia/1-basics/1-11-fayly-katalogi-i-puti/intro), [1.12 Цифровые угрозы](/encyclopedia/1-basics/1-12-tsifrovye-ugrozy-i-model-zashchity/intro), [Цифровая безопасность (112)](/encyclopedia/1-basics/1-035-bazovaya-informatika/112) |
 | **Цифровая грамотность** | [1.035. Базовая информатика — о разделе](/encyclopedia/1-basics/1-035-bazovaya-informatika/intro) | Блоки 201–511, [лаборатория](https://lab.spirzen.ru/lab/tasks/intro) |
-| **Хочу в IT** | [1.03. Дорожная карта](/encyclopedia/1-basics/1-03-dorozhnaya-karta-izucheniya/1) | [1.26 Карьера](/encyclopedia/1-basics/1-26-karera-v-it-i-mify/intro), [1.02 Обзор Вселенной IT](/encyclopedia/1-basics/1-02-vvedenie/1) |
+| **Хочу в IT** | [1.03. Дорожная карта](/encyclopedia/1-basics/1-03-dorozhnaya-karta-izucheniya/1) | [1.26 Карьера](/encyclopedia/1-basics/1-26-karera-v-it-i-mify/intro), [1.02 Обзор Spirzen](/encyclopedia/1-basics/1-02-vvedenie/1) |
 | **Играю и хочу разбираться** | [Компьютерные игры](/encyclopedia/1-basics/1-18-kompyuternye-igry/1) | [Тест на геймера](/encyclopedia/1-basics/1-18-kompyuternye-igry/101), [Игроведение](https://games.spirzen.ru/games/9-03-igrovaya-industriya/game-studies/intro), [Игровая индустрия](https://games.spirzen.ru/games/9-03-igrovaya-industriya/intro) |
 | **Уже уверенный пользователь** | [1.035. Советы для начинающего](/encyclopedia/1-basics/1-035-bazovaya-informatika/201) | [Скрипты и автоматизация](/encyclopedia/4-code-dev/4-011-instrumenty-razrabotki/402), [2. Система и сеть](/section/system-network) |
 
@@ -91,7 +91,7 @@ mindmap
 
 ---
 
-## Знакомство с Вселенной IT
+## Знакомство с Spirzen
 
 <ul class="it-toc-articles">
   <li><a href="/encyclopedia/1-basics/1-01-davayte-poznakomimsya/1">1.01. Давайте познакомимся</a></li>
@@ -99,10 +99,10 @@ mindmap
 
 ---
 
-## Обзор структуры Вселенной IT
+## Обзор структуры Spirzen
 
 <ul class="it-toc-articles">
-  <li><a href="/encyclopedia/1-basics/1-02-vvedenie/1">1.02. Обзор структуры Вселенной IT</a></li>
+  <li><a href="/encyclopedia/1-basics/1-02-vvedenie/1">1.02. Обзор структуры Spirzen</a></li>
   <li><a href="/encyclopedia/1-basics/1-02-vvedenie/2">1.02. Архитектура знаний</a></li>
 </ul>
 

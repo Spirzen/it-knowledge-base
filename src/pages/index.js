@@ -247,7 +247,7 @@ function HomepageUniverseBanner() {
 export default function Home() {
   return (
     <Layout
-      title="Вселенная IT"
+      title="Spirzen"
       description="Открытая энциклопедия по информационным технологиям"
       paddingTop={false}
       paddingBottom={false}>

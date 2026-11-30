@@ -1,6 +1,6 @@
 ---
 title: Лицензия
-description: Проект Вселенная IT распространяется под Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+description: Проект Spirzen распространяется под Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
 sidebar_label: Лицензия
 slug: /about/license
 ---
@@ -10,16 +10,16 @@ import ExternalPlayEmbed from '@site/src/components/ExternalPlayEmbed';
 
 # Лицензия
 
-## Открытая лицензия "Вселенная IT"
+## Открытая лицензия "Spirzen"
 
-Проект "Вселенная IT" распространяется под **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License** (CC BY-NC-SA 4.0).
+Проект "Spirzen" распространяется под **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License** (CC BY-NC-SA 4.0).
 
 Ребята, я не какая-то коммерческая структура, не корпорация и не богач. В то же время у меня нет жадности, и поэтому нет цели "заработать" - я создал этот проект исключительно чтобы поделиться с миром интересной информацией.
 
 <ExternalPlayEmbed example="about/license-usage-play" title="License Usage" />
 
-Проекты "Вселенная IT" и "Вселенная ИТ" - разные.
-1. "Вселенная IT" - открытая энциклопедия, бесплатная и общедоступная, создаваемая на чистом энтузиазме.
+Проекты "Spirzen" и "Вселенная ИТ" - разные.
+1. "Spirzen" - открытая энциклопедия, бесплатная и общедоступная, создаваемая на чистом энтузиазме.
 2. "Вселенная ИТ" - более крупная и серьёзная платформа, распространяемая по гибридной модели (бесплатная часть и платная часть).
 
 ---
@@ -72,7 +72,7 @@ import ExternalPlayEmbed from '@site/src/components/ExternalPlayEmbed';
 ## Авторские права
 
 **Автор**: Тагиров Тимур Владиславович  
-**Проект**: Вселенная IT  
+**Проект**: Spirzen  
 **Год**: 2026
 
 ---
@@ -82,7 +82,7 @@ import ExternalPlayEmbed from '@site/src/components/ExternalPlayEmbed';
 При использовании материалов проекта, пожалуйста, указывайте:
 
 ```
-Источник: Тагиров Т.В. "Вселенная IT" - открытая база знаний
+Источник: Тагиров Т.В. "Spirzen" - открытая база знаний
 URL: https://spirzen.github.io/it-knowledge-base/
 Лицензия: CC BY-NC-SA 4.0
 ```

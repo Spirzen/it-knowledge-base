@@ -13,7 +13,7 @@ const basicsDir = path.join(__dirname, '..', 'docs', 'encyclopedia', '1-basics')
 /** intro.md → блок related (показывается компонентом ArticleRelated) */
 const INTRO_RELATED = {
   '1-01-davayte-poznakomimsya': [
-    {title: 'Обзор структуры Вселенной IT', doc: 'encyclopedia/1-basics/1-02-vvedenie/intro'},
+    {title: 'Обзор структуры Spirzen', doc: 'encyclopedia/1-basics/1-02-vvedenie/intro'},
     {title: 'Дорожная карта изучения', doc: 'encyclopedia/1-basics/1-03-dorozhnaya-karta-izucheniya/intro'},
   ],
   '1-02-vvedenie': [

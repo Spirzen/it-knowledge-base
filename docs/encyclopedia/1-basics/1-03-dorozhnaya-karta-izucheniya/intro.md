@@ -1,6 +1,6 @@
 ---
 title: Дорожная карта изучения — о разделе
-description: "Подборка материалов раздела Дорожная карта изучения в энциклопедии Вселенная IT."
+description: "Подборка материалов раздела Дорожная карта изучения в энциклопедии Spirzen."
 sidebar_label: Дорожная карта изучения — о разделе
 related:
   - title: "Обзор структуры"
@@ -15,7 +15,7 @@ related:
     doc: encyclopedia/1-basics/1-26-karera-v-it-i-mify/13
   - title: "Восприятие IT в обществе"
     doc: encyclopedia/1-basics/1-04-kak-vidyat-it-obychnye-lyudi/1
-  - title: "Знакомство с Вселенной IT — о разделе"
+  - title: "Знакомство с Spirzen — о разделе"
     doc: encyclopedia/1-basics/1-01-davayte-poznakomimsya/intro
   - title: "Базовая информатика — о разделе"
     doc: encyclopedia/1-basics/1-035-bazovaya-informatika/intro
@@ -55,7 +55,7 @@ import DocCardList from '@theme/DocCardList';
 
 Статья входит в [тематические подборки](/about/collections) и блок "С чего начать?" на [главной](/). Соседние шаги того же маршрута:
 
-**Старт в IT** — [Основы компьютерной грамотности](/encyclopedia/1-basics/1-035-bazovaya-informatika/101), [Обзор структуры Вселенной IT — о разделе](/encyclopedia/1-basics/1-02-vvedenie/intro), [Восприятие IT в обществе](/encyclopedia/1-basics/1-04-kak-vidyat-it-obychnye-lyudi/1), [Знакомство с Вселенной IT — о разделе](/encyclopedia/1-basics/1-01-davayte-poznakomimsya/intro), [Базовая информатика — о разделе](/encyclopedia/1-basics/1-035-bazovaya-informatika/intro), [Советы для новичка — о разделе](/encyclopedia/1-basics/1-035-bazovaya-informatika/intro), [Карьера в IT и мифы — о разделе](/encyclopedia/1-basics/1-26-karera-v-it-i-mify/intro).
+**Старт в IT** — [Основы компьютерной грамотности](/encyclopedia/1-basics/1-035-bazovaya-informatika/101), [Обзор структуры Spirzen — о разделе](/encyclopedia/1-basics/1-02-vvedenie/intro), [Восприятие IT в обществе](/encyclopedia/1-basics/1-04-kak-vidyat-it-obychnye-lyudi/1), [Знакомство с Spirzen — о разделе](/encyclopedia/1-basics/1-01-davayte-poznakomimsya/intro), [Базовая информатика — о разделе](/encyclopedia/1-basics/1-035-bazovaya-informatika/intro), [Советы для новичка — о разделе](/encyclopedia/1-basics/1-035-bazovaya-informatika/intro), [Карьера в IT и мифы — о разделе](/encyclopedia/1-basics/1-26-karera-v-it-i-mify/intro).
 
 {/* /sidebar-collections */}
 

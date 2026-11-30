@@ -2,7 +2,7 @@
 title: Go — о разделе
 description: >-
   Go (Golang) — синтаксис, goroutines, модули и веб (Gin); маршрут раздела
-  для backend и системного программирования в энциклопедии Вселенная IT.
+  для backend и системного программирования в энциклопедии Spirzen.
 sidebar_label: Go — о разделе
 related:
   - title: "Kotlin — о разделе"

@@ -36,7 +36,7 @@ export default function UniverseMap() {
     <section className={styles.universeMap} aria-labelledby="universe-map-title">
       <div className="container">
         <Heading as="h2" className={styles.title} id="universe-map-title">
-          Карта Вселенной IT
+          Карта Spirzen
         </Heading>
         <p className={styles.subtitle}>
           Девять разделов вокруг ядра — нажмите узел на орбите или выберите в списке,

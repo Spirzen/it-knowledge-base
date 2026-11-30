@@ -1,6 +1,6 @@
 ---
 title: Elixir — о разделе
-description: "Подборка материалов раздела Elixir в энциклопедии Вселенная IT."
+description: "Подборка материалов раздела Elixir в энциклопедии Spirzen."
 sidebar_label: Elixir — о разделе
 related:
   - title: "Scala — о разделе"

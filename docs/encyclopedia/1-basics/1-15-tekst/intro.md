@@ -1,6 +1,6 @@
 ---
 title: Текст — о разделе
-description: "Подборка материалов раздела Текст в энциклопедии Вселенная IT."
+description: "Подборка материалов раздела Текст в энциклопедии Spirzen."
 sidebar_label: Текст — о разделе
 related:
   - title: "Работа с Microsoft Word"
